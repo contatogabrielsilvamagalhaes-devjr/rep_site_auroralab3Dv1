@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurora Lab 3D | Impressão 3D personalizada e sob encomenda</title>
+<link rel="canonical" href="https://auroralab3d.com.br/">
+<meta name="description" content="Impressão 3D personalizada e sob encomenda: chaveiros, cortadores de biscoito, brindes corporativos, expositores e peças exclusivas. Solicite seu orçamento na Aurora Lab 3D.">
+<meta name="keywords" content="impressão 3D personalizada, serviço de impressão 3D, peças personalizadas em 3D, brindes personalizados, cortadores de biscoito, expositores personalizados, impressão 3D sob encomenda">
+<meta property="og:title" content="Aurora Lab 3D | Impressão 3D personalizada">
+<meta property="og:description" content="Sua ideia. Nossa criação. Produtos reais feitos com impressão 3D, para você e para sua empresa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://auroralab3d.com.br/">
+<meta name="theme-color" content="#07040f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Aurora Lab 3D","email":"auroralab3d@gmail.com","telephone":"+55 21 99192-8679","sameAs":["https://www.instagram.com/auroralab3d"],"description":"Impressão 3D personalizada, brindes corporativos e peças sob encomenda."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* A marca é escura nos dois modos: os tokens são os mesmos. */
+:root{--ink:#07040f;--ink2:#0e0820;--panel:#140c2b;--line:#2a1d52;--violet:#6d28d9;--violet2:#8b5cf6;--magenta:#d946ef;--blue:#2f6bff;--cyan:#22d3ee;--text:#f5f2ff;--muted:#b4a9d6;--r:20px;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#07040f}}
+:root[data-theme="dark"]{--ink:#07040f}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--ink);color:var(--text);font:400 1.0625rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.12;margin:0 0 .6em;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,6vw,4.4rem);font-weight:700}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:600}
+h3{font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 1em;color:var(--muted);max-width:62ch}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(4rem,9vw,7rem) 0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;left:-9999px}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);background:rgba(7,4,15,.78);backdrop-filter:blur(14px);border-bottom:1px solid rgba(139,92,246,.18)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:700 1.1rem Sora,sans-serif}
+/* LOGO: substitua o conteúdo de .logo-slot por <img src="logo.png" alt="Aurora Lab 3D" height="40"> */
+.logo-slot{display:flex;align-items:center;gap:.6rem}
+.logo{border-radius:50%;display:block}
+.logo-slot .mk{width:38px;height:38px;border-radius:10px;border:1px dashed var(--violet2);display:grid;place-items:center;font-size:.6rem;color:var(--muted);text-align:center;line-height:1.1}
+nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--text)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:.55rem .8rem;font:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;cursor:pointer;text-decoration:none;font:600 1rem Figtree,sans-serif;padding:.95rem 1.5rem;border-radius:14px;color:#fff;transition:transform .2s,box-shadow .2s}
+.btn.main{background:linear-gradient(120deg,var(--violet),var(--magenta));box-shadow:0 8px 30px -8px rgba(217,70,239,.55)}
+.btn.main:hover{transform:translateY(-2px);box-shadow:0 12px 36px -8px rgba(217,70,239,.7)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn.sm{padding:.6rem 1rem;font-size:.9rem;border-radius:12px}
+/* hero */
+.hero{padding-top:calc(68px + clamp(3rem,8vw,6rem));position:relative;overflow:hidden;background:radial-gradient(60% 50% at 80% 10%,rgba(109,40,217,.38),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(47,107,255,.2),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero p.lead{font-size:1.2rem;color:#d4cbf0}
+.cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.grad{background:linear-gradient(100deg,var(--violet2),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.print{width:100%;max-width:440px;margin-inline:auto;display:block;overflow:visible}
+.pwrap{text-align:center}
+.cap{margin:.6rem auto .8rem;font-size:.92rem;color:var(--cyan)}
+#nz{position:fixed;left:0;top:0;z-index:60;pointer-events:none;opacity:0;transition:opacity .2s;will-change:transform;filter:drop-shadow(0 0 6px rgba(34,211,238,.55))}
+#nz svg{display:block;transform-origin:14px 38px;transition:transform .18s}
+#nz.hot svg{transform:scale(1.28)}
+#nz.hot path{fill:#d946ef}
+#nz.dn svg{transform:translateY(3px) scale(.92)}
+#nz.off{opacity:0!important}
+#trail{position:fixed;inset:0;width:100%;height:100%;z-index:59;pointer-events:none}
+.nz-on,.nz-on *{cursor:none!important}
+.nz-on input,.nz-on textarea,.nz-on select{cursor:auto!important}
+.trust{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:2.2rem;color:var(--muted);font-size:.95rem}
+.trust span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cyan);margin-right:.5rem}
+/* sobre */
+.about{background:var(--ink2);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.pillars{display:grid;gap:1rem}
+.pillar{padding:1.4rem 1.5rem;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(160deg,rgba(109,40,217,.14),transparent)}
+.pillar p{margin:0}
+/* produtos */
+.head{max-width:720px;margin-bottom:2.2rem}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2rem}
+.tab{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font:500 .95rem Figtree,sans-serif;cursor:pointer;transition:.2s}
+.tab:hover{color:var(--text);border-color:var(--violet2)}
+.tab[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.photo{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;font-size:.8rem;color:var(--muted);background:repeating-linear-gradient(45deg,#150d30,#150d30 12px,#1a1038 12px,#1a1038 24px);border-bottom:1px solid var(--line)}
+.photo svg{width:56px;height:56px;margin-bottom:.4rem;opacity:.7}
+.card .in{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card p{font-size:.95rem;flex:1}
+.cat{font-size:.82rem;color:var(--cyan);margin-bottom:.3rem}
+.note{margin-top:1.6rem;font-size:.92rem}
+/* empresas */
+.biz{background:radial-gradient(50% 70% at 100% 50%,rgba(47,107,255,.22),transparent 70%),var(--ink2);border-block:1px solid var(--line)}
+.biz .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.list li{padding:1.1rem 1.2rem;border:1px solid var(--line);border-radius:16px;background:rgba(20,12,43,.7);font-weight:500}
+.list li small{display:block;color:var(--muted);font-weight:400;margin-top:.2rem;font-size:.88rem;line-height:1.45}
+/* processo */
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;position:relative}
+.steps li{counter-increment:s;padding:1.3rem;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(120deg,var(--violet),var(--blue));font:700 .95rem Sora,sans-serif;margin-bottom:.9rem}
+.steps p{font-size:.92rem;margin:0}
+/* contato */
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem}
+.ways{display:grid;gap:.9rem;margin-top:1.6rem}
+.way{display:block;padding:1.1rem 1.3rem;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:var(--panel);transition:border-color .2s}
+.way:hover{border-color:var(--cyan)}
+.way b{display:block;font-family:Sora,sans-serif;font-weight:600}
+.way span{color:var(--muted);font-size:.95rem}
+form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(1.3rem,3vw,2rem);display:grid;gap:1rem}
+label{display:grid;gap:.4rem;font-weight:500;font-size:.95rem}
+input,select,textarea{font:inherit;color:var(--text);background:var(--ink);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.18)}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.msg{min-height:1.4em;font-size:.95rem;color:var(--cyan);margin:0}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:900px){
+ .hero .wrap,.about .wrap,.biz .wrap,.contact .wrap{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .menu{display:block}
+ nav{position:absolute;top:100%;left:0;right:0;background:var(--ink);border-bottom:1px solid var(--line);display:none;padding:1rem 1.25rem}
+ nav.open{display:block}
+ nav ul{flex-direction:column;gap:1rem}
+ .bar .btn{display:none}
+}
+@media (max-width:560px){.list,.two,.steps{grid-template-columns:1fr}.cta .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="sr" href="#conteudo">Ir para o conteúdo</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#inicio" aria-label="Aurora Lab 3D, página inicial">
+   <span class="logo-slot"><img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEVeF5emKdrVytxPFGaHIamSYOUAAAKuntUYICnLq9pjXtdipPMz3/VP1fuelaVZUmQ0nd9qUKABAAUvFFGMXKw4GpfUUvQySqzEKvByJdskVGI7fNknkpoAAAAAAAD7+/wyBk1uF41JCG8aAixUE3ImBjfu5/LLN/Lj2OyrKtIAAALYyOSPJLA6BWcAAAEAAAEnP0goAAAAMHRSTlP///////+q//////////////8p//////////////4A//////////////9v////S9T/BdAZAAAFVUlEQVR42q2YiXKjOhBFWxIYO3HsYBwnkzcMEmIRm/n/v3stsW9ZqnxrquxM4OR2q1u0gH/butzz3a72jerdLr9fvrgYNin5zl9ol19+CVqjdKxfgPLa/0J1/kNQ7n+r/Aege+3/QPX9O9DO/6F2X4Iutf9j1Zdt0N3/le5boF9ypiT4arXY3nxwfj7jx949n93Pz/366sG2H1neiPkCcAgo3u86zgvq737NE2xy4ixNU66/heEhCAI09fn8rEnHNVIHuizi0py0NCDQIBX5vue6BjUiXWagxbqLD5K2lhpQcBOYrqp6155GVTAFLerQI1ofKfShBYcP5ss31PF4fJfzyoSNhQfSkmQPoh+Yew9B78fjK3izNMF6YPFNBckhI9kNepAiadRbeiPeNDhYr6BTYIJBT1ncOyKp0EHD2+vx5f2PPa0mA1pw9kEjm2SYpQFkmfTBKyYJiNuvXQfaMmQspVbMexCY3741oKfj58gSrGWoM6QtpVnVOyKiWdEGZL92lVk3oHVDSZJoS4CxzUG+zpEBHQdLsFJD+0RzAkMi5AZhdQiSCeilAb12we006LJuKKAG5JBbVrUgqwc9d6C/faPAMjJjSCmP6ruxeNLWUQGkSbb/3IOG2GAZ2VkXX3KSV313YGOb8BYEUQd61qD/ELTvYoNlEVFtKGGcKaV0h6WCOy0obK546kDDjvIP7luGuHdKtkFvWEdPr8OGcod83dDZ45wZEEnDFRBo0PPLcwfKYbdqyOEo/6SS4EYyzh2NpCFULegJQX9s/OhBuwUI1z6hictD/OvnJFAZKQcQb0G2swTVS0NUHaoqjM0PaCjsQFW4DaphxVChDcH5RHWGMotHcgX0NgX5sGxXqqjnHpQuS+z+jAvRgvgXjuagxtDJNAl1rlaZRZJoENWgqgXZ3zrShhQtigAh11JYZRlJcYvkSRUGFDeXubbdOHK2QMZQoQJ0DgLKknHJy1QgiGKkWFvDpRw0yFkH6XalBVVXEKiI8TjmwsJWPatCJ+kcTyaDpyfbHkD1bP8oaGGBZkhULCNLZKX0ClXoDqa9TvgEl38GUD0uyD3VGUquYUtByViIkjB5xcwlwUQnvGEATSq7LcYwNggt/M9ICFLKGLNUqCnqqkkDKJ+0K6WKxdhmQzKMJc/3sAKKsTBnmN/90LT3iaEDNe06TiqmvSxx9a5UGXUkGhzEaLwZbWwmQ+ps+n789BbMyjImpeeenEEHx7HJsOajrfasW0JdNUdOiguzVGaZ4Jgz3qhChVhqQLg/bLV5v/aJolfOGOOzgUIIVmaElPgbgwnDKmxIvaV8eBzt1cE54bOQsVDOdgQumMiaMSfL2i+cg9HocdTFFgnEaPHF44DrhLcEnAZw2rFkBa6FIDk8IPvYkKRR8dpEzRgWQYPBGEsSSQAXf4LxI7sfIkIBUchNRU+E5RBHxpRWaVnYNBiZXWbt/FzPxxoWRZGJDj9ZxMRCJi0Wbpq4g4KNA0Yqx2PNUEo86sWmHKsTyQhIGUKIKSK322TQGj3+Y7PEuHJhA9M4baJViRLYQ8hBQ+WtCS1fG0Z1wzcNO1ebMKzKSgeIeyTOF9Z0GB2Px3xTVSvMIbjIKXGeZ7PxeDyS8JCNbg2jsaDV1RaGY80H9skcaRisI7DuZtfFf1cj3M+FOWDEiyPEZG7D59cgFvaCXhYxHLZyqJmcIrCeGkPj1ccFI1kjQ0k/vLVj1pQUm8i6KmxWvqHg8eTDYDKxcfCbj8nxEJxWV6VtnTK2fRR93OH4ccf1x71AeNwrjQe+ZHnca58Hvoh64KuxB76saxM/e3341bX/A4d+JAJTcYucAAAAAElFTkSuQmCC" alt="" width="44" height="44"><span>Aurora Lab 3D</span></span>
+  </a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Principal">
+   <ul>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#produtos">Produtos</a></li>
+    <li><a href="#empresas">Para empresas</a></li>
+    <li><a href="#projetos">Como funciona</a></li>
+    <li><a href="#contato">Contato</a></li>
+   </ul>
+  </nav>
+  <a class="btn main sm" href="#contato">Solicite seu orçamento</a>
+ </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <div>
+   <h1>Sua ideia. <span class="grad">Nossa criação.</span> Infinitas possibilidades.</h1>
+   <p class="lead">Transformamos criatividade em realidade com impressão 3D, personalização e soluções desenvolvidas para você e sua empresa.</p>
+   <div class="cta">
+    <a class="btn main" href="#produtos">Conheça nossos produtos</a>
+    <a class="btn ghost" href="#contato">Solicite um orçamento</a>
+   </div>
+   <div class="trust"><span>Peças personalizadas</span><span>Produção sob encomenda</span><span>Para pessoas e empresas</span></div>
+  </div>
+  <div class="pwrap">
+   <svg id="press" class="print" viewBox="0 0 400 400" role="img" aria-label="Impressora 3D imprimindo uma peça camada por camada">
+    <defs>
+     <radialGradient id="glow"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#22d3ee" stop-opacity=".8"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+     <linearGradient id="bed" x1="0" x2="1"><stop offset="0" stop-color="#2a1d52"/><stop offset=".5" stop-color="#6d28d9"/><stop offset="1" stop-color="#2a1d52"/></linearGradient>
+    </defs>
+    <rect x="38" y="30" width="10" height="324" rx="5" fill="#1a1038" stroke="#2a1d52"/>
+    <rect x="352" y="30" width="10" height="324" rx="5" fill="#1a1038" stroke="#2a1d52"/>
+    <rect x="28" y="346" width="344" height="16" rx="8" fill="url(#bed)"/>
+    <ellipse cx="200" cy="346" rx="120" ry="9" fill="#6d28d9" opacity=".25"/>
+    <g id="layers"></g>
+    <ellipse id="live" fill="none" stroke="#e9fbff" stroke-width="2.5" stroke-linecap="round" pathLength="100"/>
+    <line id="rail" x1="43" x2="357" y1="60" y2="60" stroke="#3b2a78" stroke-width="6" stroke-linecap="round"/>
+    <g id="head"><circle cy="2" r="16" fill="url(#glow)"/><rect x="-10" y="-34" width="20" height="20" rx="5" fill="#1a1038" stroke="#22d3ee" stroke-width="1.5"/><rect x="-6" y="-28" width="12" height="3" rx="1.5" fill="#8b5cf6"/><path d="M-7 -14h14L0 0z" fill="#22d3ee"/></g>
+   </svg>
+   <p class="cap" id="cap" aria-live="polite">Imprimindo: Vaso</p>
+   <button class="btn ghost sm" id="next" type="button">Imprimir outra peça</button>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="sobre">
+ <div class="wrap">
+  <div>
+   <h2>Ideias que saem da tela e chegam às suas mãos</h2>
+   <p>A Aurora Lab 3D nasceu para transformar ideias em produtos físicos por meio da impressão 3D. Cada peça parte de uma conversa: o que você imagina, para que serve e como deve ser.</p>
+   <p>Unimos criatividade, tecnologia e personalização para criar desde um chaveiro com a sua cara até expositores e peças exclusivas para o negócio de outras pessoas.</p>
+   <a class="btn ghost" href="https://www.instagram.com/auroralab3d" target="_blank" rel="noopener">Veja nosso trabalho no Instagram</a>
+  </div>
+  <div class="pillars">
+   <div class="pillar"><h3>Criatividade</h3><p>Do desenho do modelo ao acabamento, cada projeto recebe uma solução pensada para ele.</p></div>
+   <div class="pillar"><h3>Tecnologia</h3><p>A impressão 3D permite formatos, tamanhos e detalhes que a produção em massa não alcança.</p></div>
+   <div class="pillar"><h3>Personalização</h3><p>Seu nome, sua marca, sua medida. Você decide como a peça final deve ser.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="produtos">
+ <div class="wrap">
+  <div class="head">
+   <h2>Personalize do seu jeito</h2>
+   <p>Explore as categorias e peça o que combina com você. Cada produto é feito sob consulta: conte o que precisa e enviamos o orçamento.</p>
+  </div>
+  <div class="tabs" role="group" aria-label="Categorias de produtos" id="tabs"></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <p class="note">As imagens são espaços reservados. Substitua pelas fotografias reais dos produtos da Aurora Lab 3D.</p>
+ </div>
+</section>
+
+<section class="biz" id="empresas">
+ <div class="wrap">
+  <div>
+   <h2>Sua empresa também pode criar algo exclusivo</h2>
+   <p>Desenvolvemos peças que reforçam a sua marca e ajudam a vender mais, com produção sob encomenda e pedidos em quantidade.</p>
+   <a class="btn main" href="#contato" data-prod="Soluções para empresas">Solicitar proposta para minha empresa</a>
+  </div>
+  <ul class="list">
+   <li>Brindes personalizados<small>Com a identidade da sua marca.</small></li>
+   <li>Expositores para pontos de venda<small>Sob medida para o seu espaço.</small></li>
+   <li>Displays de produtos<small>Para destacar o que você vende.</small></li>
+   <li>Peças exclusivas<small>Desenvolvidas a partir da sua necessidade.</small></li>
+   <li>Produção sob encomenda<small>Do protótipo ao lote final.</small></li>
+   <li>Parcerias comerciais<small>Pedidos recorrentes e em quantidade.</small></li>
+  </ul>
+ </div>
+</section>
+
+<section id="projetos">
+ <div class="wrap">
+  <div class="head">
+   <h2>Transforme sua ideia em realidade</h2>
+   <p>Um projeto personalizado segue cinco etapas simples, do primeiro contato à entrega.</p>
+  </div>
+  <ol class="steps">
+   <li><h3>Você apresenta a ideia</h3><p>Conte o que quer criar, com referências, medidas ou desenhos.</p></li>
+   <li><h3>Avaliamos a produção</h3><p>Analisamos se a peça é viável e qual o melhor caminho.</p></li>
+   <li><h3>Desenvolvemos a peça</h3><p>Criamos o modelo 3D do seu produto.</p></li>
+   <li><h3>Imprimimos em 3D</h3><p>A peça ganha forma, camada por camada.</p></li>
+   <li><h3>Entregamos o produto</h3><p>Você recebe a peça final, pronta para usar.</p></li>
+  </ol>
+  <div class="cta"><a class="btn main" href="#contato">Solicite seu orçamento</a></div>
+ </div>
+</section>
+
+<section class="contact" id="contato">
+ <div class="wrap">
+  <div>
+   <h2>Vamos criar algo juntos?</h2>
+   <p>Descreva sua ideia no formulário. Ele abre uma mensagem pronta para o nosso e-mail, e você também pode falar com a gente pelas redes.</p>
+   <div class="ways">
+    <a class="way" href="https://www.instagram.com/auroralab3d" target="_blank" rel="noopener"><b>Instagram</b><span>@auroralab3d</span></a>
+    <a class="way" href="mailto:auroralab3d@gmail.com"><b>E-mail</b><span>auroralab3d@gmail.com</span></a>
+    <a class="way" id="wa" href="#orcamento"><b>WhatsApp</b><span id="wat">(21) 99192-8679</span></a>
+   </div>
+  </div>
+  <form id="orcamento" novalidate>
+   <div class="two">
+    <label>Nome<input name="nome" autocomplete="name" required></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+   </div>
+   <div class="two">
+    <label>Tipo de pedido<select name="tipo"><option>Produto personalizado</option><option>Cortadores e confeitaria</option><option>Decoração</option><option>Chaveiros e acessórios</option><option>Brindes corporativos</option><option>Soluções para empresas</option><option>Outro projeto</option></select></label>
+    <label>Quantidade aproximada<input name="qtd" inputmode="numeric" placeholder="Ex.: 1 ou 100"></label>
+   </div>
+   <label>Conte sua ideia<textarea name="ideia" required placeholder="O que você quer criar? Tamanho, cores, uso, referências…"></textarea></label>
+   <button class="btn main" type="submit">Enviar pedido de orçamento</button>
+   <p class="msg" role="status" id="msg"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© <span id="yr">2026</span> Aurora Lab 3D. Todos os direitos reservados.</span>
+  <span><a href="https://www.instagram.com/auroralab3d" target="_blank" rel="noopener">@auroralab3d</a> · <a href="mailto:auroralab3d@gmail.com">auroralab3d@gmail.com</a></span>
+ </div>
+</footer>
+
+<script>
+/* CONFIGURAÇÃO: coloque o número do WhatsApp com país e DDD, só dígitos. Ex.: "5521999999999" */
+const WHATSAPP_NUMBER = "5521991928679";
+const CATS = ["Personalizados","Cortadores e confeitaria","Decoração","Chaveiros e acessórios","Brindes corporativos","Soluções para empresas"];
+/* Para adicionar produtos, inclua uma linha: [categoria, nome, descrição]. */
+const PRODUCTS = [
+ [0,"Peça personalizada","Modelada a partir da sua ideia, no tamanho e no formato que você precisar."],
+ [0,"Presente personalizado","Um presente único, com nome, tema ou detalhes escolhidos por você."],
+ [1,"Cortador de biscoito","Formatos exclusivos para festas, datas especiais e produção de confeitaria."],
+ [1,"Kit de confeitaria","Cortadores e ferramentas sob medida para a sua receita ou marca."],
+ [2,"Objeto decorativo","Peças para decorar casa, escritório e eventos, com estilo próprio."],
+ [2,"Miniatura especial","Miniaturas e peças de detalhe feitas a partir de uma referência."],
+ [3,"Chaveiro personalizado","Com nome, símbolo ou formato escolhido por você."],
+ [3,"Acessório sob encomenda","Pequenos acessórios criados do zero, ou adaptados ao seu gosto."],
+ [4,"Brinde corporativo","Brindes com a identidade da sua empresa, em pequenas ou grandes quantidades."],
+ [4,"Brinde para eventos","Lembranças diferentes para ações, feiras e datas comemorativas."],
+ [5,"Expositor e display","Expositores para pontos de venda, feitos nas medidas dos seus produtos."],
+ [5,"Peça funcional","Peças utilitárias e componentes sob encomenda para o seu negócio."]
+];
+const grid=document.getElementById("grid"),tabs=document.getElementById("tabs");
+let cur=-1;
+function draw(){
+ grid.innerHTML="";
+ PRODUCTS.forEach(([c,n,d])=>{
+  if(cur>-1&&c!==cur)return;
+  const el=document.createElement("article");el.className="card";
+  el.innerHTML='<div class="photo"><div><svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="1.4" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg><br>Foto do produto</div></div><div class="in"><div class="cat"></div><h3></h3><p></p><button class="btn ghost sm" type="button">Solicitar orçamento</button></div>';
+  el.querySelector(".cat").textContent=CATS[c];
+  el.querySelector("h3").textContent=n;
+  el.querySelector("p").textContent=d;
+  el.querySelector("button").onclick=()=>pick(n,c);
+  grid.appendChild(el);
+ });
+}
+function pick(name,c){
+ const f=document.getElementById("orcamento");
+ if(c!==undefined)f.tipo.selectedIndex=Math.min(c,5);
+ f.ideia.value="Tenho interesse em: "+name+".\n";
+ document.getElementById("contato").scrollIntoView({behavior:"smooth"});
+ setTimeout(()=>f.ideia.focus({preventScroll:true}),500);
+}
+["Todos",...CATS].forEach((t,i)=>{
+ const b=document.createElement("button");b.className="tab";b.type="button";b.textContent=t;
+ b.setAttribute("aria-pressed",i===0);
+ b.onclick=()=>{cur=i-1;[...tabs.children].forEach((x,j)=>x.setAttribute("aria-pressed",j===i));draw()};
+ tabs.appendChild(b);
+});
+draw();
+document.querySelectorAll("[data-prod]").forEach(a=>a.addEventListener("click",()=>{
+ const f=document.getElementById("orcamento");f.tipo.value="Soluções para empresas";
+}));
+/* WhatsApp */
+const wa=document.getElementById("wa");
+if(WHATSAPP_NUMBER){
+ wa.href="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent("Olá! Vim pelo site da Aurora Lab 3D e gostaria de um orçamento.");
+ wa.target="_blank";wa.rel="noopener";
+}else{document.getElementById("wat").textContent="Em breve. Use o formulário ou o Instagram."}
+/* Formulário: abre o e-mail já preenchido */
+document.getElementById("orcamento").addEventListener("submit",e=>{
+ e.preventDefault();
+ const f=e.target,m=document.getElementById("msg");
+ if(!f.nome.value.trim()||!f.email.validity.valid||!f.ideia.value.trim()){m.textContent="Preencha nome, um e-mail válido e a descrição da ideia.";return}
+ const body=["Nome: "+f.nome.value,"E-mail: "+f.email.value,"Tipo de pedido: "+f.tipo.value,"Quantidade: "+(f.qtd.value||"não informada"),"","Ideia:",f.ideia.value].join("\n");
+ location.href="mailto:auroralab3d@gmail.com?subject="+encodeURIComponent("Orçamento: "+f.tipo.value)+"&body="+encodeURIComponent(body);
+ m.textContent="Abrimos o seu e-mail com o pedido pronto. É só enviar.";
+});
+/* Menu mobile */
+const mb=document.querySelector(".menu"),nv=document.getElementById("nav");
+mb.onclick=()=>{const o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+nv.addEventListener("click",e=>{if(e.target.tagName==="A"){nv.classList.remove("open");mb.setAttribute("aria-expanded",false)}});
+document.getElementById("yr").textContent=new Date().getFullYear();
+const fi=document.createElement("link");fi.rel="icon";fi.href=document.querySelector(".logo").src;document.head.appendChild(fi);
+
+/* Impressora: imprime peças diferentes, camada por camada */
+(()=>{
+const svg=document.getElementById("press");if(!svg)return;
+const NS="http://www.w3.org/2000/svg",N=44,LH=5.6,BASE=322,CX=200,PER=.32;
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const S=[
+ {n:"Vaso",h:232,r:t=>44+34*Math.sin(Math.PI*(t*.85+.1))},
+ {n:"Taça",h:262,r:t=>t<.12?46-32*t/.12:t<.5?14:14+64*Math.pow(Math.sin((t-.5)/.5*Math.PI/2),.7)},
+ {n:"Torre ondulada",h:205,r:t=>70-40*t+5*Math.sin(t*Math.PI*12)}
+];
+const g=svg.querySelector("#layers"),live=svg.querySelector("#live"),head=svg.querySelector("#head"),rail=svg.querySelector("#rail"),cap=document.getElementById("cap");
+let si=0,els=[],done=0,phase=0,pt=0,hx=330,hy=90,last=0,raf=0,vis=false;
+function place(){head.setAttribute("transform","translate("+hx+","+hy+")");rail.setAttribute("y1",hy-34);rail.setAttribute("y2",hy-34)}
+function showAll(){els.forEach(o=>o.e.style.display="");done=N;live.style.display="none"}
+function build(){
+ g.textContent="";els=[];
+ for(let i=0;i<N;i++){
+  const t=i/(N-1),r=S[si].r(t),h=S[si].h+t*70,e=document.createElementNS(NS,"ellipse"),cy=BASE-i*LH;
+  e.setAttribute("cx",CX);e.setAttribute("cy",cy);e.setAttribute("rx",r);e.setAttribute("ry",r*.28);
+  e.setAttribute("fill","hsl("+h+" 68% 36%)");e.setAttribute("stroke","hsl("+h+" 90% 66%)");e.setAttribute("stroke-width","1.6");
+  e.style.display="none";g.appendChild(e);els.push({e,cx:CX,cy,rx:r,ry:r*.28});
+ }
+ done=0;pt=0;phase=0;g.style.opacity=1;live.style.display="";
+ cap.textContent="Imprimindo: "+S[si].n;
+ if(calm){showAll();hx=330;hy=90}
+ place();
+}
+function frame(ts){
+ const dt=Math.min(.05,(ts-last)/1000);last=ts;pt+=dt;
+ if(phase===0){
+  const p=pt/PER;
+  if(p>=N){phase=1;pt=0;showAll();return}
+  const i=Math.floor(p),f=p-i,L=els[i];
+  while(done<i)els[done++].e.style.display="";
+  ["cx","cy","rx","ry"].forEach(k=>live.setAttribute(k,L[k]));
+  live.setAttribute("stroke-dasharray",(f*100)+" 100");
+  const a=f*Math.PI*2;hx=L.cx+L.rx*Math.cos(a);hy=L.cy+L.ry*Math.sin(a);place();
+ }else if(phase===1){
+  hx+=(330-hx)*Math.min(1,dt*3);hy-=dt*25;place();
+  if(pt>2.4){phase=2;pt=0}
+ }else{
+  g.style.opacity=Math.max(0,1-pt/.7);
+  if(pt>.7){si=(si+1)%S.length;build()}
+ }
+}
+function tick(ts){raf=0;if(!vis)return;frame(ts);raf=requestAnimationFrame(tick)}
+build();
+if(!calm)new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis&&!raf){last=performance.now();raf=requestAnimationFrame(tick)}}).observe(svg);
+document.getElementById("next").onclick=()=>{si=(si+1)%S.length;build()};
+})();
+
+/* Cursor em forma de bico de impressora, deixando um rastro de filamento */
+(()=>{
+if(!matchMedia("(hover:hover) and (pointer:fine)").matches)return;
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const el=document.createElement("div");el.id="nz";el.setAttribute("aria-hidden","true");
+el.innerHTML='<svg viewBox="0 0 28 40" width="28" height="40"><rect x="5" y="2" width="18" height="18" rx="5" fill="#1a1038" stroke="#22d3ee" stroke-width="1.5"/><rect x="9" y="7" width="10" height="3" rx="1.5" fill="#8b5cf6"/><path d="M8 20h12l-6 17z" fill="#22d3ee"/><circle cx="14" cy="38" r="2.2" fill="#fff"/></svg>';
+document.body.appendChild(el);document.documentElement.classList.add("nz-on");
+const cv=document.createElement("canvas");cv.id="trail";document.body.appendChild(cv);
+const cx=cv.getContext("2d");let dpr=1;
+function size(){dpr=Math.min(2,devicePixelRatio||1);cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener("resize",size);
+const TTL=900,pts=[],drops=[];let raf=0,lastT=0;
+function draw(){
+ raf=0;const now=performance.now();cx.clearRect(0,0,innerWidth,innerHeight);cx.lineCap="round";
+ while(pts.length&&now-pts[0].t>TTL)pts.shift();
+ while(drops.length&&now-drops[0].t>600)drops.shift();
+ for(let i=1;i<pts.length;i++){
+  const a=pts[i-1],b=pts[i];if(b.b)continue;
+  const k=1-(now-b.t)/TTL;
+  cx.strokeStyle="hsla("+(280-90*k)+",90%,65%,"+k+")";cx.lineWidth=.8+3*k;
+  cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();
+ }
+ drops.forEach(d=>{const k=1-(now-d.t)/600;cx.fillStyle="hsla(300,90%,65%,"+k+")";cx.beginPath();cx.arc(d.x,d.y+(1-k)*14,7*k+1,0,6.3);cx.fill()});
+ if(pts.length||drops.length)raf=requestAnimationFrame(draw);
+}
+function kick(){if(!raf)raf=requestAnimationFrame(draw)}
+addEventListener("mousemove",e=>{
+ el.style.transform="translate("+(e.clientX-14)+"px,"+(e.clientY-38)+"px)";el.style.opacity=1;
+ const t=e.target.closest?e.target:document.body;
+ el.classList.toggle("hot",!!t.closest("a,button,.tab,label,summary"));
+ el.classList.toggle("off",!!t.closest("input,textarea,select"));
+ if(calm)return;
+ const now=performance.now();
+ pts.push({x:e.clientX,y:e.clientY,t:now,b:now-lastT>120});lastT=now;kick();
+},{passive:true});
+addEventListener("mousedown",e=>{el.classList.add("dn");if(!calm){drops.push({x:e.clientX,y:e.clientY,t:performance.now()});kick()}});
+addEventListener("mouseup",()=>el.classList.remove("dn"));
+document.documentElement.addEventListener("mouseleave",()=>{el.style.opacity=0});
+})();
+</script>
+</body>
+</html>
